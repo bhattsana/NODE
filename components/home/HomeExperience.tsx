@@ -8,7 +8,6 @@ import { SplitText } from "gsap/SplitText";
 
 import Navbar from "@/components/navigation/Navbar";
 import NetworkHeroVisual from "@/components/three/NetworkHeroVisual";
-import StoryNetworkVisual from "@/components/three/StoryNetworkVisual";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -171,7 +170,7 @@ return () => {
             <p className="eyebrow">A NETWORK OF DOERS.</p>
 
             <h1 className="hero-heading">
-              IDEAS DON'T
+              IDEAS DON&apos;T
               <br />
               BUILD THEMSELVES<span className="orange">.</span>
             </h1>
@@ -249,7 +248,7 @@ return () => {
 
             <p className="story-description">
               Whether you have an idea to explore or the skills to
-              build one, there's a place for you in the network.
+              build one, there&apos;s a place for you in the network.
             </p>
           </div>
 

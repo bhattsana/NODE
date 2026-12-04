@@ -210,7 +210,7 @@ clusters
   }))
   .sort((a, b) => a.distance - b.distance)
   .slice(0, surfaceConnections)
-  .forEach(({ center, index }) => {
+  .forEach(({ center }) => {
     const direction = center.clone().normalize();
 
     const surfacePoint = direction.clone().multiplyScalar(1.55);
@@ -584,7 +584,7 @@ export default function NetworkScene({
 
       <Environment preset="studio" />
 
-      <Network />
+      {ecosystem ? <Ecosystem /> : <Network />}
 
     </>
   );
