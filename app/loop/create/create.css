@@ -134,7 +134,7 @@
 .loop-create-field input::placeholder,
 .loop-create-field textarea::placeholder { color: #606060; }
 .loop-create-field input:focus,
-.loop-create-field textarea:focus { border-color: rgba(255,79,31,.7); background: #141414; box-shadow: 0 0 0 3px rgba(255,79,31,.06); }
+.loop-create-field textarea:focus { border-color: rgba(184,255,53,.7); background: #141414; box-shadow: 0 0 0 3px rgba(184,255,53,.06); }
 .loop-create-field input[aria-invalid="true"],
 .loop-create-field textarea[aria-invalid="true"] { border-color: #bd4b35; }
 .loop-create-error { color: #ff8061; font-size: 10px; }
@@ -162,7 +162,7 @@
 }
 .loop-create-category-field button.is-active,
 .loop-create-frequency button.is-active,
-.loop-create-choice button.is-active { border-color: var(--loop-orange); background: rgba(255,79,31,.09); color: var(--loop-orange); }
+.loop-create-choice button.is-active { border-color: var(--loop-orange); background: rgba(184,255,53,.09); color: var(--loop-orange); }
 
 .loop-create-duration {
   min-height: 76px;
@@ -206,7 +206,7 @@
   align-items: center;
   gap: 7px;
   margin-bottom: 24px;
-  border: 1px solid rgba(255,79,31,.45);
+  border: 1px solid rgba(184,255,53,.45);
   background: transparent;
   color: var(--loop-orange);
   padding: 0 12px;
@@ -250,7 +250,7 @@
 .loop-create-preview-head div span,
 .loop-create-preview-live { color: #777; font-family: var(--font-geist-mono), monospace; font-size: 7px; letter-spacing: .08em; }
 .loop-create-preview-live { display: flex; align-items: center; gap: 6px; color: var(--loop-orange); }
-.loop-create-preview-live i { width: 5px; height: 5px; border-radius: 50%; background: var(--loop-orange); box-shadow: 0 0 8px rgba(255,79,31,.5); }
+.loop-create-preview-live i { width: 5px; height: 5px; border-radius: 50%; background: var(--loop-orange); box-shadow: 0 0 8px rgba(184,255,53,.5); }
 .loop-create-preview-card { min-height: 440px; overflow: hidden; border: 1px solid var(--loop-border); background: linear-gradient(145deg, #181818, #111); }
 .loop-create-preview-card-head { height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid var(--loop-border); color: #777; font-family: var(--font-geist-mono), monospace; font-size: 7px; letter-spacing: .1em; }
 .loop-create-preview-card-head span:last-child { display: flex; align-items: center; gap: 6px; }
@@ -281,7 +281,7 @@
 .loop-create-review-label { color: var(--loop-orange); font-family: var(--font-geist-mono), monospace; font-size: 8px; letter-spacing: .1em; }
 .loop-create-review-grid h2 { margin-top: 14px; font-size: 34px; line-height: 1.05; }
 .loop-create-review-description { min-height: 72px; margin-top: 14px; color: #aaa; font-size: 13px; line-height: 1.7; }
-.loop-create-category { display: inline-flex; height: 30px; align-items: center; border: 1px solid rgba(255,79,31,.35); color: var(--loop-orange); padding: 0 9px; font-family: var(--font-geist-mono), monospace; font-size: 8px; }
+.loop-create-category { display: inline-flex; height: 30px; align-items: center; border: 1px solid rgba(184,255,53,.35); color: var(--loop-orange); padding: 0 9px; font-family: var(--font-geist-mono), monospace; font-size: 8px; }
 .loop-create-review-grid dl { margin-top: 20px; }
 .loop-create-review-grid dl div { padding: 12px 0; border-top: 1px solid var(--loop-border); }
 .loop-create-review-grid dt { color: #777; font-family: var(--font-geist-mono), monospace; font-size: 7px; letter-spacing: .1em; }

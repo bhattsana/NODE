@@ -7,7 +7,7 @@
   --foreground: #f2f2f0;
   --muted: #898989;
   --silver: #c9c9c9;
-  --accent: #ff5a1f;
+  --accent: #b8ff35;
   --border: rgba(255, 255, 255, 0.14);
 }
 
@@ -500,7 +500,7 @@ button {
 }
 
 .orange {
-  color: #ff5a1f;
+  color: #b8ff35;
 }
 
 .silver-text {
@@ -584,7 +584,7 @@ button {
   background:
     radial-gradient(
       ellipse at 75% 50%,
-      rgba(255,90,31,0.055),
+      rgba(184,255,53,0.055),
       transparent 45%
     ),
     #0b0b0b;
@@ -784,7 +784,7 @@ button {
   background:
     radial-gradient(
       ellipse at 85% 55%,
-      rgba(255,90,31,0.09),
+      rgba(184,255,53,0.09),
       transparent 42%
     ),
     #0b0b0b;
@@ -796,7 +796,7 @@ button {
   top: 0;
   background: radial-gradient(
     circle,
-    rgba(255,90,31,0.07),
+    rgba(184,255,53,0.07),
     transparent 70%
   );
 }
